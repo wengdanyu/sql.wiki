@@ -30,3 +30,13 @@ Welcome to the sql wiki!
 ## 查询去重后的列数据
 **和 unique 有什么不同？**
 `select distinct country from websites`
+
+## 查询并排序
+`select * from websites order by name`
+
+### 降序排序
+`select * from websites order by name desc`
+
+
+
+
